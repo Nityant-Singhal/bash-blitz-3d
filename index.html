@@ -1283,8 +1283,9 @@ function createCricketer(team, role = 'fielder') {
   root.add(legR);
 
   // Cylinder torso rotated -90° so u=0.75 (BACK: number + surname) faces -Z straight at Broadcast camera!
+  // Swap scale X/Z because of the 90° rotation so shoulders stay broad left-to-right!
   const torso = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.22, 0.70, 14), jerseyMat);
-  torso.position.y = 1.18; torso.scale.set(1.02, 1, 0.72); torso.rotation.y = -Math.PI * 0.5; torso.castShadow = true; root.add(torso);
+  torso.position.y = 1.18; torso.scale.set(0.72, 1, 1.04); torso.rotation.y = -Math.PI * 0.5; torso.castShadow = true; root.add(torso);
 
   const hasHelm = role === 'batter' || role === 'keeper';
   const head = new THREE.Mesh(new THREE.SphereGeometry(0.17, 12, 10), hasHelm ? helmMat : skinMat);

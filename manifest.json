@@ -1,13 +1,13 @@
 {
-  "name": "Bash Blitz 3D — Night Broadcast Cricket",
-  "short_name": "Bash Blitz 3D",
-  "description": "Fast, authentic 3D night-stadium T20 cricket game with loft button, shot styles, bowling swing & seam control, live jumbotron, DRS Hawk-Eye, and procedural Web Audio.",
+  "name": "Big Bash Cricket 3D — BBL | WBBL 2026–27",
+  "short_name": "Big Bash 3D",
+  "description": "Authentic BBL|16 (Men's) & WBBL|12 (Women's) 2026–27 3D cricket with 7 formats (2/5/10/100-Ball/20/50/Test Match), unlimited Lofts, true Spin & Swing, Bowling Fan Wheel, live Field Radar, side-on crease movement, and Hawk-Eye DRS.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "landscape",
-  "background_color": "#060d1f",
-  "theme_color": "#060d1f",
+  "background_color": "#071226",
+  "theme_color": "#071226",
   "icons": [
     {
       "src": "./icon.svg",
