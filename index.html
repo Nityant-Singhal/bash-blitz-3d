@@ -1292,9 +1292,9 @@ function buildStadium() {
 
   // Giant Live Jumbotron Scoreboard clearly framed above/right of the sightscreen!
   paintJumbotron();
-  const jGroup = new THREE.Group(); jGroup.position.set(17, 9.2, 59); jGroup.lookAt(0, 8, -28);
-  const jFrame = new THREE.Mesh(new THREE.BoxGeometry(17.2, 8.6, 1.0), new THREE.MeshStandardMaterial({ color: '#0b1224', metalness: 0.72, roughness: 0.26 }));
-  const jScreen = new THREE.Mesh(new THREE.PlaneGeometry(16.0, 7.6), new THREE.MeshBasicMaterial({ map: jumboTex, side: THREE.FrontSide }));
+  const jGroup = new THREE.Group(); jGroup.position.set(17.5, 6.8, 58.5); jGroup.lookAt(0, 7.5, -28);
+  const jFrame = new THREE.Mesh(new THREE.BoxGeometry(16.4, 7.8, 1.0), new THREE.MeshStandardMaterial({ color: '#0b1224', metalness: 0.72, roughness: 0.26 }));
+  const jScreen = new THREE.Mesh(new THREE.PlaneGeometry(15.2, 6.9), new THREE.MeshBasicMaterial({ map: jumboTex, side: THREE.FrontSide }));
   jScreen.position.z = 0.54;
   jGroup.add(jFrame, jScreen); scene.add(jGroup);
 
@@ -2434,8 +2434,8 @@ function updateCamera(dt) {
   } else if (state.camMode === 'WICKET_ZOOM') {
     camT.set(1.9, 2.3, 5.4); lookT.set(0, 0.55, STUMP_Z);
   } else {
-    if (portrait) { camT.set(1.8 * sgn, 13.5, -32.0); lookT.set(0, 1.2, 1.0); }
-    else { camT.set(2.2 * sgn, 10.6, -27.5); lookT.set(0, 1.5, 2.0); }
+    if (portrait) { camT.set(1.8 * sgn, 13.5, -32.0); lookT.set(0, 1.5, 1.5); }
+    else { camT.set(2.2 * sgn, 10.6, -27.5); lookT.set(0, 2.2, 2.5); }
   }
   const damp = 1 - Math.exp(-dt * 4.5);
   camera.position.lerp(camT, damp); lookC.lerp(lookT, damp);
