@@ -129,7 +129,7 @@ html, body {
 .pills { display: flex; flex-wrap: wrap; gap: 8px; }
 .stat-pill { padding: 7px 13px; border-radius: 999px; font-size: 11.5px; font-weight: 800; display: inline-flex; gap: 6px; align-items: center; letter-spacing: 0.04em; }
 .stat-pill .val { color: var(--gold); font-variant-numeric: tabular-nums; }
-.home-center { text-align: center; max-width: 600px; width: 100%; }
+.home-center { text-align: center; max-width: 680px; width: 100%; }
 .brand-badge {
   display: inline-flex; align-items: center; gap: 7px; font-size: 10.5px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase;
   padding: 6px 15px; border-radius: 999px; background: rgba(255,94,20,0.16);
@@ -137,8 +137,8 @@ html, body {
   backdrop-filter: blur(8px);
 }
 .brand-title {
-  font-size: clamp(44px, 8.4vw, 78px); font-weight: 900; line-height: 0.92; text-transform: uppercase;
-  letter-spacing: 0.025em; filter: drop-shadow(0 10px 30px rgba(0,0,0,0.92));
+  font-size: clamp(34px, 6.2vw, 64px); font-weight: 900; line-height: 0.94; text-transform: uppercase;
+  letter-spacing: 0.025em; white-space: nowrap; filter: drop-shadow(0 10px 30px rgba(0,0,0,0.92));
 }
 .brand-title span {
   background: linear-gradient(95deg, #ffd43b 0%, #ff8229 45%, #38bdf8 100%);
@@ -1159,13 +1159,13 @@ function makeCrowdTexture() {
 // Live Giant Stadium LED Ribbon
 const ledCanvas = document.createElement('canvas'); ledCanvas.width = 1024; ledCanvas.height = 96;
 const ledCtx = ledCanvas.getContext('2d');
-const ledTex = new THREE.CanvasTexture(ledCanvas); ledTex.colorSpace = THREE.SRGBColorSpace; ledTex.wrapS = THREE.RepeatWrapping; ledTex.wrapT = THREE.RepeatWrapping; ledTex.repeat.set(-9, 1);
+const ledTex = new THREE.CanvasTexture(ledCanvas); ledTex.colorSpace = THREE.SRGBColorSpace; ledTex.wrapS = THREE.RepeatWrapping; ledTex.wrapT = THREE.RepeatWrapping; ledTex.repeat.set(-12, 1);
 function paintLED(msg, bg, fg, edge) {
   ledCtx.fillStyle = bg; ledCtx.fillRect(0, 0, 1024, 96);
   ledCtx.fillStyle = edge; ledCtx.fillRect(0, 0, 1024, 9); ledCtx.fillRect(0, 87, 1024, 9);
-  ledCtx.font = '900 44px system-ui, sans-serif'; ledCtx.fillStyle = fg;
+  ledCtx.font = '900 38px system-ui, sans-serif'; ledCtx.fillStyle = fg;
   ledCtx.textAlign = 'center'; ledCtx.textBaseline = 'middle';
-  ledCtx.fillText(msg, 256, 48); ledCtx.fillText(msg, 768, 48);
+  ledCtx.fillText(msg, 512, 48, 940);
   ledTex.needsUpdate = true;
 }
 
@@ -1678,6 +1678,7 @@ function beginInnings(playerBatting) {
   state.batterX = 0; state.aimAngleDeg = 0; state.stance = state.loftLock ? 'loft' : 'drive';
   state.selectedVarIdx = 0; state.swingAmt = 0;
   document.getElementById('swing-slider').value = 0; updateSwingLabel();
+  document.getElementById('btn-wicket-side').textContent = state.isOverWicket ? 'OVER THE WICKET' : 'ROUND THE WICKET';
   applyTeamKits(); applyField(getFieldPreset());
   resetStumps(batterStumps); resetStumps(bowlerStumps);
   glowStumps(batterStumps, '#000', 0); glowStumps(bowlerStumps, '#000', 0);
@@ -2372,7 +2373,7 @@ function togglePause() { if (!isPlaying()) return; state.paused = !state.paused;
 let resetArmed = false;
 function bindUI() {
   document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => { audio.click(); document.getElementById(b.dataset.close).classList.add('hidden'); });
-  document.getElementById('btn-play').onclick = () => { audio.unlock(); audio.click(); renderSetup(); document.getElementById('modal-setup').classList.remove('hidden'); };
+  document.getElementById('btn-play').onclick = () => { audio.unlock(); audio.click(); if (state.modeId === 'derby') state.modeId = 'two_over'; renderSetup(); document.getElementById('modal-setup').classList.remove('hidden'); };
   document.getElementById('btn-derby').onclick = () => startDerby();
   document.getElementById('btn-teams').onclick = () => { audio.click(); state.previewTeamId = save.teamId; renderTeamsModal(); document.getElementById('modal-teams').classList.remove('hidden'); };
   document.getElementById('btn-bats').onclick = () => { audio.click(); renderBats(); document.getElementById('modal-bats').classList.remove('hidden'); };
