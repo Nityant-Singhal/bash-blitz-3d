@@ -624,8 +624,8 @@ html, body {
       </div>
       <div id="tv-league-end" class="tv-league-end">
         <span id="tv-lg-txt">BBL</span>
-        <button id="btn-mute" class="icon-sq" aria-label="Mute">🔊</button>
-        <button id="btn-pause" class="icon-sq" aria-label="Pause">⏸</button>
+        <button id="btn-mute" class="icon-sq" aria-label="Mute"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg></button>
+        <button id="btn-pause" class="icon-sq" aria-label="Pause"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg></button>
       </div>
     </div>
   </div>
@@ -2026,6 +2026,7 @@ function updateHUD() {
     : fmt.isTest ? `DAY ${state.day} S${state.session} • OV ${Math.floor(state.legalBalls/6)}.${state.legalBalls%6}`
     : `OVERS ${Math.floor(state.legalBalls/6)}.${state.legalBalls%6}(${fmt.overs})`;
   document.getElementById('tv-overs').textContent = ovStr;
+  document.getElementById('tv-speed').textContent = state.delivery ? `${state.delivery.kmh} km/h` : (curBowler().isSpin ? '86 km/h' : '142 km/h');
   const crr = (state.runs / Math.max(0.166, state.legalBalls/6)).toFixed(2);
   document.getElementById('tv-rr').textContent = state.target > 0 && state.innings === state.maxInnings ? `NEED ${Math.max(0, state.target-state.runs)}` : `CRR ${crr}`;
   document.getElementById('tv-over-dots').innerHTML = state.overHist.map(l => `<span class="odot ${l==='4'?'b4':l==='6'?'b6':l==='W'?'bW':(l==='Wd'||l==='Nb')?'bX':''}">${l}</span>`).join('');
@@ -2223,7 +2224,9 @@ function bindUI() {
   document.getElementById('btn-field').onclick = () => { audio.click(); state.fieldIdx=(state.fieldIdx+1)%3; applyField(getFieldPreset()); updateHUD(); };
   document.getElementById('btn-sim-over').onclick = () => simCurrentOver();
   document.getElementById('btn-declare').onclick = () => { audio.click(); checkEnd(true); };
-  document.getElementById('btn-mute').onclick = () => { audio.unlock(); audio.muted=!audio.muted; audio.sync(); document.getElementById('btn-mute').textContent=audio.muted?'🔇':'🔊'; };
+  const svgOn = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>';
+  const svgOff = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff5e73" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>';
+  document.getElementById('btn-mute').onclick = () => { audio.unlock(); audio.muted=!audio.muted; audio.sync(); document.getElementById('btn-mute').innerHTML=audio.muted?svgOff:svgOn; };
   document.getElementById('btn-pause').onclick = () => togglePause();
   document.getElementById('btn-drs-yes').onclick = () => startDRS();
   document.getElementById('btn-drs-no').onclick = () => skipDRS();
@@ -2270,9 +2273,9 @@ function updateCamera(dt) {
   } else if (state.camMode === 'BATTER') {
     camT.set(state.batterX*0.4, 3.3, 14.5); lookT.set(0, 1.4, -2.5);
   } else {
-    // EXACT Images 1, 2, 5 Broadcast TV view: Umpire + Bowler foreground, huge pitch, Batter side-on far end!
-    camT.set(0.95 * sgn, 6.2, -19.2);
-    lookT.set(0, 1.05, 5.8);
+    // EXACT Images 1, 2, 5 Broadcast TV view: pulled slightly back so Umpire + full bowler back sit cleanly above scorebar!
+    camT.set(0.95 * sgn, 6.8, -22.2);
+    lookT.set(0, 0.85, 5.0);
   }
   const d = 1 - Math.exp(-dt * 4.8);
   camera.position.lerp(camT, d); lookC.lerp(lookT, d);

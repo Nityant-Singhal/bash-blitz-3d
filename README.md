@@ -1,17 +1,16 @@
 <p align="center">
-  <img src="screenshots/banner.svg" alt="Bash Blitz 3D — Night Broadcast Cricket" width="100%" />
+  <img src="screenshots/banner.svg" alt="Big Bash Cricket 3D — BBL|16 & WBBL|12 2026-27 Edition" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://nityant-singhal.github.io/bash-blitz-3d/"><img src="https://img.shields.io/badge/▶_Play_Live-FF5E14?style=for-the-badge&logoColor=white" alt="Play Live" /></a>
-  <img src="https://img.shields.io/badge/8_Franchises-0B193B?style=for-the-badge" alt="8 Franchises" />
-  <img src="https://img.shields.io/badge/5_Shot_Styles-0B193B?style=for-the-badge" alt="5 Shot Styles" />
-  <img src="https://img.shields.io/badge/Swing_•_Seam_•_DRS-0B193B?style=for-the-badge" alt="Swing Seam DRS" />
-  <img src="https://img.shields.io/badge/Zero_Build_•_Three.js-0B193B?style=for-the-badge" alt="Zero Build Three.js" />
+  <a href="https://nityant-singhal.github.io/bash-blitz-3d/"><img src="https://img.shields.io/badge/▶_Play_Live-FFE033?style=for-the-badge&logoColor=0B1018" alt="Play Live" /></a>
+  <img src="https://img.shields.io/badge/Men_BBL|16_•_Women_WBBL|12-0B193B?style=for-the-badge" alt="BBL and WBBL" />
+  <img src="https://img.shields.io/badge/7_Match_Formats-0B193B?style=for-the-badge" alt="7 Match Formats" />
+  <img src="https://img.shields.io/badge/True_Spin_•_Swing_•_DRS-0B193B?style=for-the-badge" alt="Spin Swing DRS" />
 </p>
 
 <p align="center">
-  A fast, authentic <strong>3D night-stadium T20 cricket game</strong> built with <strong>Three.js</strong>, procedural Canvas jerseys, a live stadium jumbotron, animated umpire signals, comfortable on-screen <strong>Loft</strong> &amp; <strong>Swing</strong> controls, Hawk-Eye DRS, and Web Audio synthesis — zero external image or audio assets.
+  Authentic <strong>2026–27 BBL|16 (Men's) &amp; WBBL|12 (Women's)</strong> 3D cricket built with <strong>Three.js</strong> — real franchise colors, colored matching pads, player surnames &amp; numbers on jersey backs, live <strong>Field Radar</strong>, 5-wedge <strong>Bowling Fan Wheel</strong>, <strong>unlimited Lofts</strong>, true <strong>Spin &amp; Swing physics</strong>, side-on crease movement, and <strong>7 formats from 2 Overs to Test Match</strong>.
 </p>
 
 ---
@@ -19,25 +18,29 @@
 ## Gallery
 
 <p align="center">
-  <img src="screenshots/bb-home.png" alt="Bash Blitz 3D Night Stadium Home Screen" width="96%" />
-  <br/><sub><strong>Night Stadium Home</strong> · Orbit camera over floodlit turf, live jumbotron &amp; match launcher</sub>
+  <img src="screenshots/bb-home.png" alt="Big Bash Cricket 3D — BBL|16 & WBBL|12 Home Screen" width="96%" />
+  <br/><sub><strong>Home Screen</strong> · Men's <strong>BBL|16</strong> &amp; Women's <strong>WBBL|12</strong> league switch, 60s Six Derby &amp; 2026–27 Squads</sub>
 </p>
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="screenshots/bb-batting.png" alt="Bash Blitz 3D Batting with Loft Button, Shot Styles & 3D Arc Preview" width="100%" />
-      <br/><sub><strong>Batting Console</strong> · Dedicated Loft / Drive / Block buttons, Loft Lock, 5 shot styles &amp; live 3D arc preview</sub>
+      <img src="screenshots/bb-batting.png" alt="BBL|16 Live Batting — Scorchers vs Stars" width="100%" />
+      <br/><sub><strong>BBL|16 Live Batting</strong> · Side-on stance, crease slide, golden Loft orb, Field Radar &amp; TV scorebar</sub>
     </td>
     <td width="50%" align="center">
-      <img src="screenshots/bb-bowling.png" alt="Bash Blitz 3D Bowling with Curved Swing Preview & Pitch Ring" width="100%" />
-      <br/><sub><strong>Bowling Swing &amp; Seam</strong> · Interactive Inswing/Outswing slider, Over/Round wicket toggle &amp; curved 3D path</sub>
+      <img src="screenshots/bb-bowling.png" alt="WBBL|12 Live Bowling — Fan Wheel & Spin Turn" width="100%" />
+      <br/><sub><strong>WBBL|12 Bowling Spin &amp; Swing</strong> · 5-wedge Fan Wheel, NB rim &amp; live curved spin arrow</sub>
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
-      <img src="screenshots/bb-teams.png" alt="Bash Blitz 3D Franchises, Procedural Jerseys & Squads" width="82%" />
-      <br/><sub><strong>Franchises &amp; Squads</strong> · 8 original teams, custom procedural jerseys &amp; player profiles</sub>
+    <td width="50%" align="center">
+      <img src="screenshots/bb-wbbl-squads.png" alt="WBBL|12 2026-27 Franchise Squads & Jersey Back Preview" width="100%" />
+      <br/><sub><strong>2026–27 Real Squads</strong> · All 8 Men's &amp; 8 Women's franchises with back-of-jersey names &amp; numbers</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="screenshots/bb-setup.png" alt="Match Setup — All 7 Formats" width="100%" />
+      <br/><sub><strong>7 Match Formats</strong> · 2 Ov · 5 Ov · 10 Ov · 100 Balls · 20 Ov · 50 Ov · Test Match</sub>
     </td>
   </tr>
 </table>
@@ -46,32 +49,28 @@
 
 ## Key Features
 
-- **Comfortable On-Screen Batting Console (Desktop + Mobile)** — Dedicated **`LOFT (6)`**, **`DRIVE (4)`**, **`BLOCK`**, **`LOFT LOCK`** toggle, crease steppers (`◄` / `►`), and **5 Shot Styles** (*Classic, Cover, Pull, Sweep, Helicopter*) with live **3D trajectory arc preview**!
-- **Interactive Bowling Swing & Seam** — Live **`INSWING / OUTSWING` slider**, quick `IN` / `OUT` buttons, **`OVER / ROUND` the wicket** angle switch, 8 delivery variations (4 Fast + 4 Spin), and a **3D curved ball path preview** on the pitch.
-- **Authentic Night-Stadium Atmosphere** — Twilight starfield sky dome, 4 floodlight towers, live **CanvasTexture Jumbotron scoreboard**, animated **LED boundary rope**, non-striker batter, running stride animations, and a **standing Umpire** signaling 6, 4, OUT, Wide & No-Ball!
-- **Lag-Proof Simulation-Clock Timing** — Timing error stays locked to the actual 3D ball position even across pauses or frame drops, with natural directional shifts (*early → leg-side, late → off-side*).
-- **Full T20 Drama & Formats** — *1-Over Super Over*, *2-Over T20 Blitz*, *5-Over Mini-Bash*, and *60s Six Derby*, plus **Power Surge**, **Free Hit**, **3D Hawk-Eye DRS**, Wagon Wheel & Pitch Map!
-- **8 Franchises & 6 Unlockable Bats** — Procedural 256×256 jersey patterns, 3-player squads with bios & stat bars, and glowing bat trails saved in `localStorage`.
+- **Men's (`BBL|16`) & Women's (`WBBL|12`) Leagues** — All **8 real franchises** (*Scorchers, Sixers, Stars, Renegades, Heat, Thunder, Strikers, Hurricanes*), exact franchise palettes, matching colored pads/helmets, and **128 real 2026–27 players** with live **surname + number** on their 3D jersey backs.
+- **All 7 Match Formats** — `2 Overs`, `5 Overs`, `10 Overs`, `100 Balls` *(5-ball sets)*, `20 Overs`, `50 Overs` *(day sky)*, and **`Test Match`** *(sunlit sky, white kits, red leather ball, 4 innings & `DECLARE`)* — plus **60s Six Derby** & **`SIM OVER`**!
+- **True Spin & Swing Physics** — Switch seamlessly between **Pacers** *(visible pre-bounce air curve up to `±1.0m`)* and **Spinners** *(higher loop, dip, dust puff & dramatic post-bounce pitch turn up to `±1.35m`)* using the 5-wedge **Bowling Fan Wheel** (`NB` rim!).
+- **Side-On Batting Stance, Crease Slide & Unlimited Lofts** — Slide left/right across the entire popping crease (`◄/►`, `A/D`, or mouse) to align with the ball's real line, adapt for **LHB vs RHB**, use the golden **`LOFT`** orb (**zero cooldown!**) or **`LOFT LOCK`**, **5 shot styles**, and the silver **`RUN`** button!
+- **Broadcast TV Presentation** — Behind-umpire TV camera (`CAM` toggle to Batter End), live circular **Field Radar**, authentic bottom TV scorebar with **`EARLY | PERFECT | LATE`** caret, **Hawk-Eye DRS**, Wagon Wheel & Pitch Map.
 
 ---
 
 ## Controls
 
-| Action | Desktop | Touch / Console |
+| Action | Desktop | Touch / Screen |
 | :--- | :--- | :--- |
-| **Aim / Shift Crease** | Move Mouse or `A / D` (`← / →`) | Left aim pad or `◄ / ►` |
-| **Loft Shot (Six)** | `Right-Click`, `W`, `K` *(or enable `LOFT LOCK`)* | **`LOFT`** button |
-| **Ground Drive (Four)** | `Left-Click` or `Space` | **`DRIVE`** button |
-| **Block** | `S` / `↓` / `L` | **`BLOCK`** button |
-| **Shot Style (Batting)** | `1–5` or `Q / E` | Style chips |
-| **Bowling Swing / Wicket Side** | `Q / E` (Swing), `C` (Over/Round), `1–4` (Variation) | Swing slider & toggles |
+| **Slide Batter Left / Right** | Mouse Move or `A / D` (`← / →`) | `◄ / ►` crease arrows |
+| **Unlimited Loft (Six)** | `W`, `Right-Click`, `K`, or `LOFT LOCK` | Golden **`LOFT`** orb |
+| **Ground Drive / Block / Run** | `Space` / `Left-Click` · `S` · `F` | **`DRIVE`** · **`BLOCK`** · **`RUN`** |
+| **Shot Styles (Batting)** | `1–5` | Style chips |
+| **Swing / Spin (Bowling)** | `Q / E` or click wheel arrow, `C` (Over/Round), `1–4` | 5-wedge **Fan Wheel** & `SWITCH` |
 | **Power Surge / DRS / Mute / Pause** | `P` / `R` / `M` / `Esc` | HUD buttons |
 
 ---
 
 ## Run Locally
-
-Because Bash Blitz 3D uses ES Modules (`<script type="module">`), serve the folder with any static server:
 
 ```bash
 npx serve .
@@ -79,10 +78,4 @@ npx serve .
 python -m http.server 8000
 ```
 
----
-
-<p align="center">
-  <a href="https://github.com/Nityant-Singhal"><img src="https://img.shields.io/badge/GitHub-Nityant--Singhal-0F172A?style=flat-square&logo=github" alt="GitHub" /></a>
-  <a href="https://www.instagram.com/nityant.singhal/?hl=en"><img src="https://img.shields.io/badge/Instagram-@nityant.singhal-0F172A?style=flat-square&logo=instagram&logoColor=F472B6" alt="Instagram" /></a>
-</p>
-<p align="center"><sub>Built by <strong>Nityant Singhal</strong> — © 2026 All Rights Reserved.</sub></p>
+<p align="center"><sub>Built by <strong>Nityant Singhal</strong> — © 2026 All Rights Reserved. Non-sponsored original fan build featuring authentic franchise colors &amp; 2026–27 rosters.</sub></p>
