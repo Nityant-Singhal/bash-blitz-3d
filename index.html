@@ -2827,6 +2827,7 @@ function setupInput() {
   });
   window.addEventListener('pointermove', e => {
     if (state.paused || !isPlaying() || isModalOpen()) return;
+    if (e.target && e.target.closest('button, input, .modal-card, #bat-left-wrap, #bat-right-wrap, #bowl-wheel-wrap, #bowl-meter-panel, #bowl-right-wrap, .hud-tr, .util-strip, .tv-league-end')) return;
     if (state.playerBatting && e.pointerType==='mouse') {
       // Map screen-left (nx=-1) to world +X, screen-right (nx=+1) to world -X!
       const nx = (e.clientX / Math.max(1, window.innerWidth))*2 - 1;
@@ -3213,8 +3214,10 @@ function loop(now) {
     }
   }
 
-  if (ballMesh.visible) { ballShadow.visible=true; ballShadow.position.set(ballMesh.position.x,0.036,ballMesh.position.z); ballShadow.scale.setScalar(THREE.MathUtils.clamp(1.2-ballMesh.position.y*0.04,0.35,1.2)); }
-  else ballShadow.visible = false;
+  if (ballMesh.visible) {
+    ballMesh.scale.setScalar(state.phase==='RUNUP' ? 0.52 : 0.84);
+    ballShadow.visible=true; ballShadow.position.set(ballMesh.position.x,0.036,ballMesh.position.z); ballShadow.scale.setScalar(THREE.MathUtils.clamp(1.1-ballMesh.position.y*0.04,0.3,1.1));
+  } else ballShadow.visible = false;
   if (state.phase!=='BALL_STRUCK') {
     fielders.forEach(f => {
       f.root.position.x=THREE.MathUtils.lerp(f.root.position.x,f.homeX,1-Math.exp(-dt*2.5));
