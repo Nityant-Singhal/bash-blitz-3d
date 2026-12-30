@@ -1,0 +1,19 @@
+{
+  "name": "Bash Blitz 3D — Night Broadcast Cricket",
+  "short_name": "Bash Blitz 3D",
+  "description": "Fast, authentic 3D night-stadium T20 cricket game with loft button, shot styles, bowling swing & seam control, live jumbotron, DRS Hawk-Eye, and procedural Web Audio.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#060d1f",
+  "theme_color": "#060d1f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

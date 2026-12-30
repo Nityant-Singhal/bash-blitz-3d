@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none" role="img" aria-label="Bash Blitz 3D — Night Broadcast Cricket">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050A18"/>
+      <stop offset="50%" stop-color="#0B193B"/>
+      <stop offset="100%" stop-color="#22183A"/>
+    </linearGradient>
+    <radialGradient id="flare" cx="82%" cy="32%" r="42%">
+      <stop offset="0%" stop-color="#FFD43B" stop-opacity="0.34"/>
+      <stop offset="42%" stop-color="#FF5E14" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B193B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beamL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E0F2FE" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="comet" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF5E14" stop-opacity="0"/>
+      <stop offset="60%" stop-color="#FFBE26" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFF7B0" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF5E14"/>
+      <stop offset="52%" stop-color="#FFD43B"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="260" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <rect width="1200" height="260" fill="url(#flare)"/>
+    <!-- Subtle twilight stars -->
+    <circle cx="710" cy="44" r="1.4" fill="#FFF" opacity="0.72"/>
+    <circle cx="792" cy="28" r="1.2" fill="#BAE6FD" opacity="0.65"/>
+    <circle cx="888" cy="52" r="1.6" fill="#FDE68A" opacity="0.75"/>
+    <circle cx="1110" cy="36" r="1.4" fill="#FFF" opacity="0.65"/>
+    <circle cx="1038" cy="24" r="1.1" fill="#BAE6FD" opacity="0.6"/>
+    <!-- Stadium floodlight beams -->
+    <polygon points="1040,18 720,260 980,260" fill="url(#beamL)"/>
+    <rect x="1018" y="16" width="44" height="14" rx="3" fill="#FFFDE7"/>
+    <!-- Lush stadium turf horizon arc -->
+    <path d="M -20 228 Q 600 186 1220 228 L 1220 260 L -20 260 Z" fill="#0F3E21"/>
+    <path d="M -20 232 Q 600 192 1220 232" stroke="#6EFF3D" stroke-opacity="0.45" stroke-width="2" fill="none"/>
+    <!-- Soaring Six comet arc & seam ball -->
+    <path d="M 690 202 Q 860 54 1020 74" stroke="url(#comet)" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+    <circle cx="1020" cy="74" r="18" fill="#F9FF9C" stroke="#FFD43B" stroke-width="2"/>
+    <path d="M 1007 65 Q 1020 76 1033 83" stroke="#D50000" stroke-width="2.8" fill="none"/>
+    <!-- Stump silhouette on right -->
+    <g fill="#F8FAFC" opacity="0.86" transform="translate(868, 170)">
+      <rect x="0" y="0" width="5" height="44" rx="2"/>
+      <rect x="9" y="0" width="5" height="44" rx="2"/>
+      <rect x="18" y="0" width="5" height="44" rx="2"/>
+      <rect x="0" y="-3" width="11" height="3" rx="1" fill="#FF5E14"/>
+      <rect x="12" y="-3" width="11" height="3" rx="1" fill="#FFD43B"/>
+    </g>
+    <!-- Typography -->
+    <text x="64" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="2.4" fill="#FFD43B">3D NIGHT STADIUM T20 CRICKET  ·  SINGLE-FILE WEB APP</text>
+    <text x="64" y="132" font-family="'Segoe UI', system-ui, sans-serif" font-size="58" font-weight="900" letter-spacing="1.4" fill="#FFFFFF">BASH BLITZ 3D</text>
+    <rect x="64" y="148" width="445" height="3.5" rx="1.75" fill="url(#rule)"/>
+    <text x="64" y="184" font-family="'Segoe UI', system-ui, sans-serif" font-size="19" font-weight="600" fill="#E2E8F0">Loft sixes, bend seamers, read Hawk-Eye &amp; chase under floodlights.</text>
+    <text x="64" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.2" fill="#7DD3FC">8 FRANCHISES  ·  5 SHOT STYLES  ·  SWING &amp; SEAM  ·  THREE.JS</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="19.25" fill="none" stroke="#FFBE26" stroke-opacity="0.34" stroke-width="1.5"/>
+</svg>

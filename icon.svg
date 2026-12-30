@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#071124"/>
+  <rect x="4" y="4" width="120" height="120" rx="24" stroke="#FF6B1A" stroke-opacity="0.4" stroke-width="2"/>
+  <defs>
+    <radialGradient id="g" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFD600" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#FF5A00" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#071124" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5D59B"/>
+      <stop offset="100%" stop-color="#C98A3C"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#g)"/>
+  <!-- Crossed cricket bat silhouette -->
+  <g transform="translate(62 66) rotate(-36)">
+    <rect x="-5" y="-44" width="10" height="24" rx="4" fill="#1E293B" stroke="#94A3B8" stroke-width="1.5"/>
+    <rect x="-11" y="-20" width="22" height="58" rx="5" fill="url(#bat)"/>
+    <line x1="0" y1="-16" x2="0" y2="34" stroke="#8A5218" stroke-width="2" stroke-opacity="0.5"/>
+  </g>
+  <!-- Glowing seam ball -->
+  <circle cx="84" cy="40" r="18" fill="#F8FF9E" stroke="#FFD600" stroke-width="2"/>
+  <path d="M 70 29 Q 84 44 98 51" stroke="#D50000" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 70 29 Q 84 44 98 51" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="2 3" fill="none"/>
+  <!-- Speed streak -->
+  <path d="M 24 96 L 68 54" stroke="#00E5FF" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.7"/>
+</svg>
